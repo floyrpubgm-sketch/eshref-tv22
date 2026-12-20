@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>ESHREF TV — Eşref Rüya</title>
+<style>
+:root{--bg:#08090b;--panel:#121418;--muted:#a6a7ad;--red:#c51d2a;--line:#25272d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f5f5f6;font-family:Inter,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1180px,92%);margin:auto}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12;background:#090909;position:sticky;top:0;z-index:10}
+.brand{font-weight:950;letter-spacing:2px;font-size:23px}.brand span{color:var(--red)}
+nav{display:flex;gap:26px;color:#c9c9ce;font-size:14px}nav a:hover{color:#fff}
+.hero{min-height:570px;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 78% 40%,#65151c88 0,transparent 40%),linear-gradient(90deg,#090909 12%,#090909dd 48%,#09090944),linear-gradient(135deg,#241115,#101115 55%,#35151a)}
+.hero:after{content:"";position:absolute;right:7%;top:9%;width:360px;height:460px;border:1px solid #ffffff20;transform:skewY(-8deg);background:linear-gradient(145deg,#ffffff08,#00000055);box-shadow:0 20px 100px #0008}
+.hero-content{position:relative;z-index:1;max-width:650px;padding:70px 0}
+.eyebrow{color:#ff6872;font-size:12px;letter-spacing:4px;font-weight:800;text-transform:uppercase}
+h1{font-size:clamp(48px,8vw,88px);line-height:.92;letter-spacing:-4px;margin:18px 0 20px;font-weight:950}
+.hero p{max-width:520px;color:#c4c4c9;line-height:1.7;font-size:16px}
+.meta{display:flex;gap:12px;align-items:center;color:#ddd;font-size:13px;margin:22px 0}.pill{border:1px solid #ffffff35;padding:6px 10px;border-radius:4px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--red);padding:14px 20px;border-radius:5px;font-weight:800;font-size:14px;transition:.2s}.btn:hover{background:#e12a38;transform:translateY(-2px)}.btn.secondary{background:#ffffff16;border:1px solid #ffffff2b}
+section{padding:42px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:22px}.section-head h2{font-size:25px;margin:0}.section-head p{color:var(--muted);font-size:13px;margin:7px 0 0}
+.controls{display:flex;gap:10px;flex-wrap:wrap}input,select{background:#15171c;color:#fff;border:1px solid #30333b;border-radius:5px;padding:12px 14px;font-size:14px;outline:none}input{min-width:220px}input:focus,select:focus{border-color:#b92a35}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.episode{background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;transition:.2s}.episode:hover{transform:translateY(-4px);border-color:#6e3037}
+.thumb{height:155px;background:linear-gradient(145deg,#37151b,#15171d 65%,#090a0d);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.thumb:before{content:"";position:absolute;width:130px;height:180px;border:1px solid #ffffff25;transform:rotate(25deg);box-shadow:0 0 70px #c51d2a22}
+.thumb strong{font-size:42px;letter-spacing:-2px;color:#ffffffdb;z-index:1}.thumb small{position:absolute;bottom:12px;left:14px;color:#ff8990;letter-spacing:3px;font-size:9px;font-weight:900}
+.ep-info{padding:14px}.ep-info h3{margin:0 0 7px;font-size:15px}.ep-info p{margin:0 0 13px;color:var(--muted);font-size:12px}.ep-info a{display:block;color:#ff737d;font-size:12px;font-weight:800}
+.notice{padding:16px 18px;border:1px solid #ffffff18;background:#101216;border-radius:7px;color:#bfc0c6;font-size:13px;line-height:1.6}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}.about-art{min-height:230px;border-radius:9px;background:radial-gradient(circle at 70% 30%,#8d1b28,#241116 45%,#101116);display:grid;place-items:center;font-size:clamp(30px,5vw,58px);font-weight:950;letter-spacing:4px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:#888b93;font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.empty{display:none;color:#bbb;padding:25px 0}
+@media(max-width:850px){.grid{grid-template-columns:repeat(3,1fr)}.hero{min-height:500px}.hero:after{right:-100px;opacity:.5}.about{grid-template-columns:1fr}}
+@media(max-width:620px){nav{gap:13px;font-size:12px}.brand{font-size:19px}.grid{grid-template-columns:repeat(2,1fr);gap:10px}.thumb{height:125px}.section-head{align-items:start;flex-direction:column}input{width:100%}.controls{width:100%}.controls>*{flex:1}.hero{min-height:510px}.hero-content{padding:55px 0}h1{letter-spacing:-2px}}
+</style>
+</head>
+<body>
+<header><div class="wrap" style="display:flex;align-items:center;justify-content:space-between;width:92%">
+<a class="brand" href="#">ESHREF<span>TV</span></a>
+<nav><a href="#home">Bosh sahifa</a><a href="#episodes">Qismlar</a><a href="#about">Serial haqida</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="hero-content">
+<div class="eyebrow">Turk seriali • Drama</div>
+<h1>EŞREF<br><span style="color:#d72b38">RÜYA</span></h1>
+<div class="meta"><span class="pill">2025</span><span class="pill">1–2-fasl</span><span class="pill">47 qism</span></div>
+<p>Eşref Tek va Nisan hikoyasi — muhabbat, sadoqat va kutilmagan burilishlarga boy serial. Sevimli qismlaringizni toping va rasmiy manbada tomosha qiling.</p>
+<a class="btn" href="https://www.kanald.com.tr/esref-ruya/bolumler" target="_blank" rel="noopener">▶ QISMLARNI KO‘RISH</a>
+</div></div></section>
+
+<section id="episodes"><div class="wrap">
+<div class="section-head"><div><h2>Barcha qismlar</h2><p>Faslni tanlang yoki kerakli qismni qidiring.</p></div>
+<div class="controls"><select id="season"><option value="all">Barcha fasllar</option><option value="1">1-fasl</option><option value="2">2-fasl</option></select><input id="search" type="search" placeholder="Qism raqamini qidirish..."></div></div>
+<div class="grid" id="episodeGrid"></div><div class="empty" id="empty">Qidiruv bo‘yicha qism topilmadi.</div>
+<div style="margin-top:24px" class="notice">Tomosha tugmasi serialning rasmiy Kanal D sahifasiga olib boradi. Ushbu muxlislar sayti videolarni o‘z serverida saqlamaydi va serial huquq egalariga tegishli.</div>
+</div></section>
+
+<section id="about"><div class="wrap about"><div><div class="eyebrow">Serial haqida</div><h2 style="font-size:30px;margin:12px 0">Eşref Rüya</h2><p style="color:#b8bac1;line-height:1.8">Eşref Tekning o‘tmishi, orzulari va Nisan bilan uchrashuvi atrofida kechadigan voqealar. Bu sahifa muxlislar uchun qismlar katalogi sifatida tayyorlangan.</p><a class="btn secondary" href="https://www.kanald.com.tr/esref-ruya" target="_blank" rel="noopener">Rasmiy serial sahifasi ↗</a></div><div class="about-art">ESHREF <span style="color:#ff6872">RÜYA</span></div></div></section>
+</main>
+<footer><div class="wrap footer-row"><span>© 2026 ESHREF TV — muxlislar loyihasi</span><span>Rasmiy kontent: Kanal D</span></div></footer>
+<script>
+const official = "https://www.kanald.com.tr/esref-ruya/bolumler";
+const episodes = Array.from({length:47},(_,i)=>({number:i+1,season:i<13?1:2}));
+const grid=document.getElementById("episodeGrid"), season=document.getElementById("season"), search=document.getElementById("search"), empty=document.getElementById("empty");
+function render(){
+ const s=season.value, q=search.value.trim();
+ const filtered=episodes.filter(e=>(s==="all"||String(e.season)===s)&&(!q||String(e.number).includes(q)));
+ grid.innerHTML=filtered.map(e=>`<article class="episode"><div class="thumb"><strong>${String(e.number).padStart(2,"0")}</strong><small>ESHREF RÜYA</small></div><div class="ep-info"><h3>${e.number===1?"Birinchi qism":e.number+"-qism"}</h3><p>${e.season}-fasl • Eşref Rüya</p><a href="${official}" target="_blank" rel="noopener">RASMIY SAHIFADA KO‘RISH ↗</a></div></article>`).join("");
+ empty.style.display=filtered.length?"none":"block";
+}
+season.addEventListener("change",render);search.addEventListener("input",render);render();
+</script>
+</body></html>
